@@ -4,53 +4,53 @@ function updateScores() {
 	var new_loc_total = 0;
 
 // Behavioral
-	var e3a = document.getElementById("E3a").value;
-	var e3c = document.getElementById("E3c").value;
-	var e3d = document.getElementById("E3d").value;
-	var e3e = document.getElementById("E3e").value;
-	var e3f = document.getElementById("E3f").value;
-	var j3g = document.getElementById("J3g").value;
-	var j3h = document.getElementById("J3h").value;
-	var j3i = document.getElementById("J3i").value;
-	var n7b = document.getElementById("N7b").value;
+	var e4a = document.getElementById("E4a").value;
+	var e4c = document.getElementById("E4c").value;
+	var e4d = document.getElementById("E4d").value;
+	var e4e = document.getElementById("E4e").value;
+	var e4f = document.getElementById("E4f").value;
+	var j4g = document.getElementById("J4g").value;
+	var j4h = document.getElementById("J4h").value;
+	var j4i = document.getElementById("J4i").value;
+	var n8 = document.getElementById("N8").value;
 
 	var new_loc_behavioral = 0;
 
-	if (n7b == 1 ||
-		e3a == 1 || 
-		e3c == 1 || 
-		e3d == 1 || 
-		e3e == 1 || 
-		e3f == 1 || 
-		j3g == 1 || 
-		j3h == 1 || 
-		j3i == 1) {
+	if (n8 == 1 ||
+		e4a == 1 || 
+		e4c == 1 || 
+		e4d == 1 || 
+		e4e == 1 || 
+		e4f == 1 || 
+		j4g == 1 || 
+		j4h == 1 || 
+		j4i == 1) {
 
 			new_loc_behavioral = 3;
 	}
 
-	if ((n7b == 2 || n7b == 3) ||
-		(e3a == 2 || e3a == 3) || 
-		(e3c == 2 || e3c == 3) ||
-		(e3d == 2 || e3d == 3) ||
-		(e3e == 2 || e3e == 3) ||
-		(e3f == 2 || e3f == 3) || 
-		(j3g == 2 || j3g == 3 || j3g == 4) || 
-		(j3h == 2 || j3h == 3 || j3h == 4) || 
-		(j3i == 2 || j3i == 3 || j3i == 4) ) {
+	if ((n8 == 2 || n8 == 3) ||
+		(e4a == 2 || e4a == 3) || 
+		(e4c == 2 || e4c == 3) ||
+		(e4d == 2 || e4d == 3) ||
+		(e4e == 2 || e4e == 3) ||
+		(e4f == 2 || e4f == 3) || 
+		(j4g == 2 || j4g == 3 || j4g == 4) || 
+		(j4h == 2 || j4h == 3 || j4h == 4) || 
+		(j4i == 2 || j4i == 3 || j4i == 4) ) {
 		
 		new_loc_behavioral = 6;
 	}
 
-	if ((n7b == 2 || n7b == 3) &&
-		((e3a == 3) || 
-		 (e3c == 3) ||
-		 (e3d == 3) ||
-		 (e3e == 3) ||
-		 (e3f == 3) || 
-		 (j3g == 3 || j3g == 4) || 
-		 (j3h == 3 || j3h == 4) || 
-		 (j3i == 3 || j3i == 4)) ) {
+	if ((n8 == 2 || n8 == 3) &&
+		((e4a == 3) || 
+		 (e4c == 3) ||
+		 (e4d == 3) ||
+		 (e4e == 3) ||
+		 (e4f == 3) || 
+		 (j4g == 3 || j4g == 4) || 
+		 (j4h == 3 || j4h == 4) || 
+		 (j4i == 3 || j4i == 4)) ) {
 
 		new_loc_behavioral = 9;
 	}
@@ -85,13 +85,13 @@ function updateScores() {
 		 c2b == 1 || 
 		 c2c == 1 || 
 		 (c3c == 1 || c3c == 2) ||
-		 d1 == 3 || 
-		 d2 == 3)) {
+		 (d1 == 2 || d1 == 3) || 
+		 (d2 == 2 || d2 == 3))) {
 
 			new_loc_cognition = 6;
 	}
 
-	if ((c1 == 3 && (d1 == 4 || d2 == 4)) || c1==4) {
+	if ((c1 == 3 && (d1 == 4 || d2 == 4)) || c1 == 4) {
 
 		new_loc_cognition = 9;
 	}
@@ -108,22 +108,22 @@ function updateScores() {
 	new_loc_total += new_loc_cognition; 
 
 // Mobility 
-	var g2f = document.getElementById("G2f").value;
-	var g2i = document.getElementById("G2i").value;
-	var g3a = document.getElementById("G3a").value;
+	var g5g = document.getElementById("G5g").value;
+	var g5j = document.getElementById("G5j").value;
+	var g1a = document.getElementById("G1a").value;
 
 	var new_loc_mobility = 0;
 
-	if ((g2f == 3 || g2f == 4) ||
-		(g2i == 3 || g2i == 4)) {
+	if ((g5g == 3 || g5g == 4) ||
+		(g5j == 3 || g5j == 4)) {
 		new_loc_mobility = 3;
 	}
 
-	if (g2f == 5 || (g2i == 5 || g2i == 6)) {
+	if (g5g == 5 || (g5j == 5 || g5j == 6)) {
 		new_loc_mobility = 6;
 	}
 
-	if (g3a == 3 || g2f == 6) {
+	if (g1a == 1 || g5g == 6) {
 		new_loc_mobility = 18;
 		document.getElementById("loc_mobility_trigger").innerHTML = "*TRIGGER";
 	}
@@ -136,26 +136,26 @@ function updateScores() {
 	new_loc_total += new_loc_mobility;
 	
 // Eating
-	var g2j = document.getElementById("G2j").value;
+	var g5k = document.getElementById("G5k").value;
 	var k2e = document.getElementById("K2e").value;
 
 	var new_loc_eating = 0;
 
 	// rules
-	if ((g2j == 1 || g2j == 2 || g2j == 3) || 
+	if ((g5k == 1 || g5k == 2 || g5k == 3) || 
 		(k2e == 1)) {
 		new_loc_eating = 3; 
 	}
 
-	if (g2j == 4) {
+	if (g5k == 4) {
 		new_loc_eating = 6;
 	}
 
-	if (g2j == 5) {
+	if (g5k == 5) {
 		new_loc_eating = 9;
 	}
 
-	if (g2j == 6) {
+	if (g5k == 6) {
 		new_loc_eating = 18;
 		document.getElementById("loc_eating_trigger").innerHTML = "*TRIGGER";
 	}
@@ -168,21 +168,21 @@ function updateScores() {
 	new_loc_total += new_loc_eating;
 
 // Toileting
-	var g2g = document.getElementById("G2g").value;
-	var g2h = document.getElementById("G2h").value;
+	var g5h = document.getElementById("G5h").value;
+	var g5i = document.getElementById("G5i").value;
 
 	var new_loc_toileting = 0;
 
-	if ((g2g == 3 || g2g == 4) && 
-		(g2h == 3 || g2h == 4)) {
+	if ((g5h == 3 || g5h == 4) || 
+		(g5i == 3 || g5i == 4)) {
 		new_loc_toileting = 3;
 	}
 
-	if (g2g == 5 || g2h == 5) {
+	if (g5h == 5 || g5i == 5) {
 		new_loc_toileting = 6;
 	}
 
-	if (g2g == 6 || g2h == 6) {
+	if (g5h == 6 || g5i == 6) {
 		new_loc_toileting = 9;
 	}
 
@@ -191,15 +191,18 @@ function updateScores() {
 	new_loc_total += new_loc_toileting; 
 
 // Bathing
-	var g2a = document.getElementById("G2a").value;
+	var g5a = document.getElementById("G5a").value;
+	var g5b = document.getElementById("G5b").value;
 
 	var new_loc_bathing = 0;
 
-	if (g2a == 3 || g2a == 4) {
+	if ((g5a == 3 || g5a == 4) || 
+		(g5b == 3 || g5b == 4)){
 		new_loc_bathing = 3;
 	}
 	
-	if (g2a == 5 || g2a == 6) {
+	if ((g5a == 5 || g5a == 6) ||
+		(g5b == 5 || g5b == 6)){
 		new_loc_bathing = 6;
 	}
 
@@ -208,21 +211,21 @@ function updateScores() {
 	new_loc_total += new_loc_bathing;
 
 // Dressing
-	var g2b = document.getElementById("G2b").value;
-	var g2c = document.getElementById("G2c").value;
-	var g2d = document.getElementById("G2d").value;
+	var g5c = document.getElementById("G5c").value;
+	var g5d = document.getElementById("G5d").value;
+	var g5e = document.getElementById("G5e").value;
 
 	var new_loc_dressing = 0;
 
-	if ((g2b == 3 || g2b == 4) ||
-		(g2c == 3 || g2c == 4) ||
-		(g2d == 3 || g2d == 4)) {
+	if ((g5c == 3 || g5c == 4) ||
+		(g5d == 3 || g5d == 4) ||
+		(g5e == 3 || g5e == 4)) {
 		new_loc_dressing = 3;
 	}
 
-	if ((g2b == 5 || g2b == 6) ||
-		(g2c == 5 || g2c == 6) ||
-		(g2d == 5 || g2d == 6)) {
+	if ((g5c == 5 || g5c == 6) ||
+		(g5d == 5 || g5d == 6) ||
+		(g5e == 5 || g5e == 6)) {
 		new_loc_dressing = 6;
 	}
 
@@ -261,29 +264,27 @@ function updateScores() {
 	new_loc_total += new_loc_rehabilitation;
 
 // Treatments 
-	var h1 = document.getElementById("H1").value;
 	var h2 = document.getElementById("H2").value;
-	var h3 = document.getElementById("H3").value;
+	var h4 = document.getElementById("H4").value;
 	var k3 = document.getElementById("K3").value;
 	var l1 = document.getElementById("L1").value;
 	var l3 = document.getElementById("L3").value;
 	var l4 = document.getElementById("L4").value;
 	var l5 = document.getElementById("L5").value;
+	var n2f = document.getElementById("N2f").value;
 	var n2g = document.getElementById("N2g").value;
-	var n2h = document.getElementById("N2h").value;
+	var n2i = document.getElementById("N2i").value;
 	var n2j = document.getElementById("N2j").value;
-	var n2k = document.getElementById("N2k").value;
 
 	var new_loc_treatments = 0;
 
-	if (h1 == 1 ||
-		(h2 == 1 || h2 == 2 || h2 == 3) || 
-		(h3 == 1) ||
+	if ((h2 == 1 || h2 == 2 || h2 == 3 || h2 == 4) || 
+		(h4 == 1) ||
 		(k3 == 5 || k3 == 6 || k3 == 7 || k3 == 8) ||
-		(n2g == 1 || n2g == 2 || n2g == 3 || n2g == 4) ||
-	    (n2h == 1 || n2h == 2 || n2h == 3 || n2h == 4) ||
-		(n2j == 1 || n2j == 2 || n2j == 3 || n2j == 4) ||
-		((n2k == 1 || n2k == 2 || n2k == 3 || n2k == 4) && 
+		(n2f == 1 || n2f == 2 || n2f == 3 || n2f == 4) ||
+	    (n2g == 1 || n2g == 2 || n2g == 3 || n2g == 4) ||
+		(n2i == 1 || n2i == 2 || n2i == 3 || n2i == 4) ||
+		((n2j == 1 || n2j == 2 || n2j == 3 || n2j == 4) && 
 		 	((l1 == 2 || l1 == 3 || l1 == 4 || l1 == 5 || l1 == 6) ||
 		    l3 == 1 || l4 == 1 || l5 == 1))) {
 		new_loc_treatments = 6;
@@ -294,15 +295,15 @@ function updateScores() {
 	new_loc_total += new_loc_treatments;
 
 // Medications
-	var g1d = document.getElementById("G1d").value;
+	var g4d = document.getElementById("G4d").value;
 
 	var new_loc_medications = 0;
 
-	if (g1d == 1 || g1d == 2 || g1d == 3 || g1d == 4) {
+	if (g4d == 1 || g4d == 2 || g4d == 3 || g4d == 4) {
 		new_loc_medications = 3;
 	}
 	
-	if (g1d == 5 || g1d == 6) {
+	if (g4d == 5 || g4d == 6) {
 		new_loc_medications = 6;
 	}	
 
@@ -311,15 +312,15 @@ function updateScores() {
 	new_loc_total += new_loc_medications;
 
 // Meal prep
-	var g1a = document.getElementById("G1a").value;
+	var g4a = document.getElementById("G4a").value;
 
 	var new_loc_mealprep = 0;
 
-	if (g1a == 3 || g1a == 4) {
+	if (g4a == 3 || g4a == 4) {
 		new_loc_mealprep = 3;
 	}	
 
-	if (g1a == 5 || g1a == 6) {
+	if (g4a == 5 || g4a == 6) {
 		new_loc_mealprep = 6; 
 	}
 
@@ -329,19 +330,20 @@ function updateScores() {
 
 // Safety pt 1
 	var d4 = document.getElementById("D4").value;
-	var j1 = document.getElementById("J1").value;
-	var j3a = document.getElementById("J3a").value;
-	var j3b = document.getElementById("J3b").value;
-	var j3c = document.getElementById("J3c").value;
-	var j3d = document.getElementById("J3d").value;
+	var j1a = document.getElementById("J1a").value;
+	var j1b = document.getElementById("J1b").value;
+	var j4a = document.getElementById("J4a").value;
+	var j4b = document.getElementById("J4b").value;
+	var j4c = document.getElementById("J4c").value;
+	var j4d = document.getElementById("J4d").value;
 
 	var a3 = document.getElementById("A3").value;
 	var a9 = document.getElementById("A9").value;
-	var b4a = document.getElementById("B4a").value;
-	var b4b = document.getElementById("B4b").value;
-	var b4c = document.getElementById("B4c").value;
-	var b4d = document.getElementById("B4d").value;
-	var b4e = document.getElementById("B4e").value;
+	var b5a = document.getElementById("B5a").value;
+	var b5b = document.getElementById("B5b").value;
+	var b5c = document.getElementById("B5c").value;
+	var b5d = document.getElementById("B5d").value;
+	var b5e = document.getElementById("B5e").value;
 
 	// extracting the numbers from the input string so that I can convert to UTC lol
 	var a3_year = Number(a3.substr(0, 4));
@@ -389,11 +391,11 @@ function updateScores() {
 	var new_loc_safety2 = 0;
 
 	if (d4 == 3 || 
-		(j1 == 1 || j1 == 2 || j1 == 3) ||
-		(j3a == 2 || j3a == 3 || j3a == 4) ||
-		(j3b == 2 || j3b == 3 || j3b == 4) ||
-		(j3c == 2 || j3c == 3 || j3c == 4) ||
-		(j3d == 2 || j3d == 3 || j3d == 4)) {
+		(j1a == 1 || j1a == 2) ||
+		(j4a == 2 || j4a == 3 || j4a == 4) ||
+		(j4b == 2 || j4b == 3 || j4b == 4) ||
+		(j4c == 2 || j4c == 3 || j4c == 4) ||
+		(j4d == 2 || j4d == 3 || j4d == 4)) {
 		new_loc_safety1 = 3; 
 	}
 
@@ -404,11 +406,11 @@ function updateScores() {
 	// alone is enough for 6, but the Falls (J1) requires the extra problem frequency 
 	// variable to get 6 points (second situation, and how I am coding it). 
 	if (d4 == 4 || 
-		((j1 == 1 || j1 == 2 || j1 == 3 || d4 == 3) && 
-		 	((j3a == 2 || j3a == 3 || j3a == 4) ||
-			 (j3b == 2 || j3b == 3 || j3b == 4) ||
-			 (j3c == 2 || j3c == 3 || j3c == 4) ||
-			 (j3d == 2 || j3d == 3 || j3d == 4)))) {
+		((j1a == 1 || j1a == 2 || j1b == 1 || j1b == 2) && 
+		 	((j4a == 2 || j4a == 3 || j4a == 4) ||
+			 (j4b == 2 || j4b == 3 || j4b == 4) ||
+			 (j4c == 2 || j4c == 3 || j4c == 4) ||
+			 (j4d == 2 || j4d == 3 || j4d == 4)))) {
 		new_loc_safety1 = 6;
 	}
 
@@ -417,27 +419,27 @@ function updateScores() {
 
 // Safety pt 2	
 	if (new_loc_safety1 == 0 && 
-	   (age >= 75 || b4a == 1 || b4b == 1 || b4c == 1 || b4d == 1 || b4e == 1)) {
+	   (age >= 75 || b5a == 1 || b5b == 1 || b5c == 1 || b5d == 1 || b5e == 1)) {
 		new_loc_safety2 = 3; 
 	}
 
 	if (new_loc_safety1 == 0 && 
-	   (age >= 75 && (b4a == 1 || b4b == 1 || b4c == 1 || b4d == 1 || b4e == 1))) {
+	   (age >= 75 && (b5a == 1 || b5b == 1 || b5c == 1 || b5d == 1 || b5e == 1))) {
 		new_loc_safety2 = 6; 
 	}
 
 	if (new_loc_safety1 == 3 && 
-	   (age >= 75 || (b4a == 1 || b4b == 1 || b4c == 1 || b4d == 1 || b4e == 1))) {
+	   (age >= 75 || (b5a == 1 || b5b == 1 || b5c == 1 || b5d == 1 || b5e == 1))) {
 		new_loc_safety2 = 6; 
 	}
 
 	if (new_loc_safety1 == 6 && 
-	   (b4a == 1 || b4b == 1 || b4c == 1 || b4d == 1 || b4e == 1)) {
+	   (b5a == 1 || b5b == 1 || b5c == 1 || b5d == 1 || b5e == 1)) {
 		new_loc_safety2 = 9; 
 	}
 
 	if (new_loc_safety1 == 3 && 
-	   (age >= 75 && (b4a == 1 || b4b == 1 || b4c == 1 || b4d == 1 || b4e == 1))) {
+	   (age >= 75 && (b5a == 1 || b5b == 1 || b5c == 1 || b5d == 1 || b5e == 1))) {
 		new_loc_safety2 = 18; // trigger
 	}
 
